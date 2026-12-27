@@ -106,23 +106,23 @@ More queries are available in `queries.sql`.
 ## Screenshots
 
 ### Teams Table
-<img width="1920" height="1080" alt="teams" src="https://github.com/user-attachments/assets/d01e0ad8-2139-4011-bc6c-d7cdeb749f4e" />
+<img width="1920" height="1020" alt="teams" src="https://github.com/user-attachments/assets/ffca9252-ef49-406b-99c0-916b69a63e8f" />
 
 
 ### Players Table
-<img width="1920" height="1080" alt="players" src="https://github.com/user-attachments/assets/c52f7364-b2d5-4dcc-8d25-0bcfdc2c1982" />
-<img width="1920" height="1080" alt="players_" src="https://github.com/user-attachments/assets/ba40f878-d902-44c2-b9b7-49bd5dcde052" />
+<img width="1920" height="1018" alt="players" src="https://github.com/user-attachments/assets/d8c4bf1c-7acb-43a9-8d0f-491629a6be5a" />
+<img width="1920" height="1020" alt="players_" src="https://github.com/user-attachments/assets/4d799e21-5402-4f8d-a63a-2747e3b57c65" />
 
 
 ### Matches Table
-<img width="1920" height="1080" alt="matches" src="https://github.com/user-attachments/assets/e6b9ef33-f122-4acd-9ab9-23f3b0622bcb" />
+<img width="1920" height="1022" alt="matches" src="https://github.com/user-attachments/assets/e0471557-32a2-470e-8a91-37a988e4b6c9" />
 
 
 ### SQL Query Results
-<img width="1920" height="1080" alt="q1" src="https://github.com/user-attachments/assets/23a7fcd5-da7a-485f-b1fb-27d8bebc412c" />
-<img width="1920" height="1080" alt="q2" src="https://github.com/user-attachments/assets/06ff4f77-f9e9-4145-aa88-4982c4761e6d" />
-<img width="1920" height="1080" alt="q3" src="https://github.com/user-attachments/assets/6007f9b0-6a8e-4f02-ad56-67bfe3c59cb8" />
-<img width="1920" height="1080" alt="q4" src="https://github.com/user-attachments/assets/9256860a-c287-4b8f-b4af-7aea14f562bf" />
+<img width="1920" height="1016" alt="q1" src="https://github.com/user-attachments/assets/bb72bad6-4142-4b33-af6d-94d3d47c300e" />
+<img width="1920" height="1018" alt="q2" src="https://github.com/user-attachments/assets/605d9ce2-4b63-41e4-8531-38fabb9c86a8" />
+<img width="1920" height="1016" alt="q3" src="https://github.com/user-attachments/assets/3b26b834-9365-4085-9a81-6a1c377ab821" />
+<img width="1920" height="1014" alt="q4" src="https://github.com/user-attachments/assets/e2942217-11cc-4d39-9390-bb3735eb0e58" />
 
 
 ## How to Run
